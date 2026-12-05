@@ -4,7 +4,7 @@ import joblib
 from flask import Flask, request, render_template_string
 
 ROOT = Path(__file__).parent
-MODEL_PATH = ROOT / "models" / "spam_classifier.joblib"
+MODEL_PATH = ROOT / "spam_classifier.joblib"
 app = Flask(__name__)
 
 PAGE = """
